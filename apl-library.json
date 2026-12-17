@@ -1,0 +1,20 @@
+{
+  "name": "carla_driver_interface",
+  "package": "carla-driver-interface",
+  "version": "1.0.0",
+  "title": "مكتبة carla_driver_interface للغة APL",
+  "description": "مكتبة carla_driver_interface للغة APL. كلمات عربية للغة APL تلف حزمة carla_driver_interface.",
+  "entry": "carla_driver_interface_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "carla-driver-interface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "carla_driver_interface"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-carla_driver_interface"
+}
