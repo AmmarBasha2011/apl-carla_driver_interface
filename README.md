@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة carla_driver_interface للغة APL
 
 مكتبة carla_driver_interface للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `carla_driver_interface`.
